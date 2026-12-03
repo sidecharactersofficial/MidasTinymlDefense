@@ -1,0 +1,10 @@
+name = "midas_proofs"
+version = "0.1.0"
+defaultTargets = ["midas_proofs"]
+
+[[lean_lib]]
+name = "MidasProofs"
+
+[[lean_exe]]
+name = "midas_proofs"
+root = "Main"
